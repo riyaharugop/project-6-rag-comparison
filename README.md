@@ -723,7 +723,7 @@ OpenAI embedding calls are optional and require the appropriate credentials and 
 |---|---|---|
 | 1 | Riya Harugop | PES2UG24AM136 |
 | 2 | Rhea Nair | PES2UG24AM133 |
-| 3 | Pragya | [Add SRN] |
+| 3 | Pragya Chowdary | [Add S |
 | 4 | Prakruthi | [Add SRN] |
 
 ### Division of Responsibilities
